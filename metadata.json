@@ -1,0 +1,7 @@
+{
+  "name": "EXECULTAR OM",
+  "description": "Uma aplicação sofisticada de gerenciamento de tarefas com otimização e insights alimentados por IA.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
